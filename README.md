@@ -15,7 +15,7 @@ the lamp room.
 Every enemy shows its **intent** before it acts — ⚔ damage, 🛡 block, ▲ buff,
 ≋ Weak, ◎ Exposed, 📄 a Soggy Page into your discard — so every turn is a
 plan: block the big hit, kill the buffer first, or spend the turn setting up
-a combo. **32 cards** (attacks, skills, powers), **12 relics**, tonics,
+a combo. **36 cards** (attacks, skills, powers), **12 relics**, tonics,
 upgrades, card removal, a moth-merchant, and seeded runs: the same seed is
 the same tower, for racing friends or retrying the climb that killed you.
 
@@ -43,7 +43,7 @@ for a specific tower.
 ## Layout
 
 - `game/` — the static browser game, one clear job per file:
-  `src/config.js` (tuning), `rng.js` (seeded runs), `cards.js` (the 32-card
+  `src/config.js` (tuning), `rng.js` (seeded runs), `cards.js` (the 36-card
   pool, relics, tonics), `enemies.js` (10 storm-things and their intents),
   `mapgen.js` (the branching tower), `combat.js` (the pure turn engine),
   `run.js` (deck, rewards, shop, events), `art.js` (SVG portraits),

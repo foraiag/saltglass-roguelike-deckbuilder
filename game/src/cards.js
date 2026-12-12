@@ -101,6 +101,19 @@ export const CARDS = {
     fx: { dmg: 7, hits: 2, weakAll: 1 }, up: { dmg: 9 },
     text: (f) => `Deal ${f.dmg} damage to ALL enemies ${f.hits} times. Apply ${f.weakAll} Weak to all.` },
 
+  prism_split: { name: 'Prism Split', cost: 1, type: 'attack', rarity: 'uncommon', icon: '🔷', target: 'enemy',
+    fx: { dmg: 6, arc: 6, draw: 1 }, up: { dmg: 8, arc: 8 },
+    text: (f) => `Deal ${f.dmg} damage. Arc ${f.arc} to another enemy. Draw ${f.draw} card.` },
+  undertow: { name: 'Undertow', cost: 1, type: 'skill', rarity: 'common', icon: '🌀', target: 'enemy',
+    fx: { exposed: 2, weak: 2, block: 4 }, up: { exposed: 3, weak: 3, block: 6 },
+    text: (f) => `Apply ${f.exposed} Exposed and ${f.weak} Weak. Gain ${f.block} Block.` },
+  moth_lantern: { name: 'Moth Lantern', cost: 1, type: 'skill', rarity: 'uncommon', icon: '🏮', target: 'self',
+    fx: { block: 8, energyNext: 1 }, up: { block: 11 },
+    text: (f) => `Gain ${f.block} Block. Gain ${f.energyNext} Flame next turn.` },
+  cathedral_bell: { name: 'Cathedral Bell', cost: 2, type: 'power', rarity: 'rare', icon: '⛪', target: 'self',
+    fx: { guard: 3, might: 1, draw: 1 }, up: { guard: 4, might: 2 },
+    text: (f) => `Gain ${f.guard} Guard and ${f.might} Might. Draw ${f.draw} card.` },
+
   // ---- status (foisted on you) ----
   soggy_page: { name: 'Soggy Page', cost: 99, type: 'status', rarity: 'status', icon: '📄', target: 'none',
     fx: { unplayable: true }, up: {},
